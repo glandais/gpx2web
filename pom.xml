@@ -49,7 +49,7 @@
         <jandex-maven-plugin.version>3.6.1</jandex-maven-plugin.version>
         <fit.version>21.222.0</fit.version>
         <timeshape.version>2026b.29</timeshape.version>
-        <spotless-maven-plugin.version>3.11.0</spotless-maven-plugin.version>
+        <spotless-maven-plugin.version>3.12.0</spotless-maven-plugin.version>
         <webp-imageio.version>0.11.0</webp-imageio.version>
     </properties>
 
