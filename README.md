@@ -1,5 +1,7 @@
 # GPX cycling tools
 
+> **⚠️ Deprecated.** gpx2web is replaced by [vcyclist](https://github.com/glandais/vcyclist) (library, command line, browser app and HTTP API). Use vcyclist for new projects. To move an existing one, follow the [migration guide](MIGRATION.md), which also lists what vcyclist does not cover yet.
+
 [![Maven Central gpx](https://img.shields.io/maven-central/v/io.github.glandais.gpx2web/gpx?label=io.github.glandais.gpx2web%3Agpx)](https://central.sonatype.com/artifact/io.github.glandais.gpx2web/gpx)
 
 ## Installation
