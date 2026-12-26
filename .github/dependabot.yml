@@ -36,6 +36,11 @@ updates:
       include: "scope"
     labels:
       - "dependencies"
+    ignore:
+      # v10 needs conventional-changelog-writer 9, but semantic-release-action v8 bundles writer 8:
+      # the release step fails. To lift once the action ships release-notes-generator 15.
+      - dependency-name: "conventional-changelog-conventionalcommits"
+        update-types: ["version-update:semver-major"]
     groups:
       minor-and-patch:
         update-types:
