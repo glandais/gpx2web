@@ -1,3 +1,14 @@
+## [1.5.3](https://github.com/glandais/gpx2web/compare/v1.5.2...v1.5.3) (2026-12-26)
+
+### Bug Fixes
+
+* **gpx:** never loop forever on consecutive points at the same place ([fb90432](https://github.com/glandais/gpx2web/commit/fb90432cc6525b5c14d0958f5fff0853ba2a04b9))
+
+### Documentation
+
+* deprecate in favour of vcyclist and add a migration guide ([#213](https://github.com/glandais/gpx2web/issues/213)) ([2479b99](https://github.com/glandais/gpx2web/commit/2479b995573bf2d6b1ec6c7a46c15858a96b920c))
+* replace repsy repository with Maven Central coordinates ([b94c7ef](https://github.com/glandais/gpx2web/commit/b94c7ef4298c7218cc9b339a6bca1301db2cb95c))
+
 ## [1.5.2](https://github.com/glandais/gpx2web/compare/v1.5.1...v1.5.2) (2026-09-25)
 
 ### Bug Fixes
