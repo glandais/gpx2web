@@ -38,11 +38,20 @@ public class PowerComputer {
     }
 
     public double getDt(double pSum, double equivalentMass, double currentSpeed, double dx) {
+        // the bisection below can not converge on a distance that does not move forward
+        if (!(dx > 0)) {
+            throw new IllegalArgumentException("dx must be positive : " + dx);
+        }
+
         double dt1 = -0.1;
         double dt2 = Constants.DT + 0.1;
 
         while (dt2 - dt1 >= dx / 10_000_000.0) {
             double dtMiddle = (dt1 + dt2) / 2;
+            if (dtMiddle <= dt1 || dtMiddle >= dt2) {
+                // double precision reached before the requested one
+                break;
+            }
             double dxMiddle = getDx(pSum, equivalentMass, currentSpeed, dtMiddle);
 
             if (dxMiddle < dx) {

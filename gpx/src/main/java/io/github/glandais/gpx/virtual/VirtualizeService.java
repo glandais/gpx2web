@@ -126,7 +126,9 @@ public class VirtualizeService {
                 return mid;
             }
 
-            if (dists[mid] < dist) {
+            // <= and not <: consecutive points at the same place share the same distance, the index
+            // we want is the last of them
+            if (dists[mid] <= dist) {
                 left = mid + 1;
             } else {
                 right = mid - 1;
